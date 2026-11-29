@@ -9,6 +9,7 @@ This project demonstrates Python modules, functions, random password generation,
 - `password_generator.py`: Generates random passwords using Python's random and string modules.
 - `helpers.py`: Contains reusable functions for calculating tables and creating welcome messages.
 - `main.py`: Imports the helpers module and uses its functions.
+- `.gitignore`: Prevents temporary Python cache files from being tracked by Git.
 - `README.md`: Provides an overview of the assignment.
 
 ## Concepts Practiced
